@@ -1,1 +1,1 @@
-# fake-job-detector by arpitha
+# fake-job-detector
